@@ -2,7 +2,7 @@
 
 그레이스 유니버스 공식 홈페이지 (GitHub Pages).
 
-- 홈: https://gogooma0828-spec.github.io/universe-home/
+- 홈: https://graceuniverse.github.io/universe-home/
 - FILMS: films/rofan/, films/dokkaebi/
 - SERIES: series/
 
