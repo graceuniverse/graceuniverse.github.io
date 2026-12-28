@@ -1,6 +1,6 @@
 # GRACE UNIVERSE
 
-그레이스 유니버스 공식 홈페이지 (GitHub Pages).
+그레이스 유니버스 · 오덕스튜디오 공식 홈페이지 (GitHub Pages).
 
 - 홈: https://graceuniverse.github.io/
 - FILMS: films/rofan/, films/dokkaebi/
