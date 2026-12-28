@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://graceuniverse.github.io/universe-home/sitemap.xml
+Sitemap: https://graceuniverse.github.io/sitemap.xml

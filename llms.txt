@@ -5,18 +5,18 @@
 대표: 그레이스 리 (Grace Lee). 2024 대한민국 인류를 빛낸 대상 SNS마케팅부문 수상(매일안전신문 보도).
 
 ## FILMS — AI 영상 작품 가이드
-- [세상은 로판에 미쳐있다 · 줄거리 지도 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/universe-home/films/rofan/): 응가리의 AI 로맨스 판타지 드라마 「세상은 로판에 미쳐있다」를 장미 정원 3D 지도로 따라가는 에피소드 가이드. 장소를 누르면 예고와 등장인물, 바로 보기 버튼이 열립니다.
-- [세상은 로판에 미쳐있다 · 황궁 회랑 산책길 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/universe-home/films/rofan/walk.html): 「세상은 로판에 미쳐있다」의 장면을 1인칭으로 걸어 보는 3D 황궁 회랑 산책길.
-- [도깨비가 우는 밤 · 줄거리 지도 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/universe-home/films/dokkaebi/): 응가리의 AI 애니메이션 「도깨비가 우는 밤」을 보름달 아래 떠 있는 섬 3D 지도로 따라가는 에피소드 가이드. 장소를 누르면 예고와 등장인물, 바로 보기 버튼이 열립니다.
-- [도깨비가 우는 밤 · 달밤 산책길 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/universe-home/films/dokkaebi/walk.html): 「도깨비가 우는 밤」의 장면을 1인칭으로 걸어 보는 3D 달밤 마을 산책길.
+- [세상은 로판에 미쳐있다 · 줄거리 지도 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/films/rofan/): 응가리의 AI 로맨스 판타지 드라마 「세상은 로판에 미쳐있다」를 장미 정원 3D 지도로 따라가는 에피소드 가이드. 장소를 누르면 예고와 등장인물, 바로 보기 버튼이 열립니다.
+- [세상은 로판에 미쳐있다 · 황궁 회랑 산책길 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/films/rofan/walk.html): 「세상은 로판에 미쳐있다」의 장면을 1인칭으로 걸어 보는 3D 황궁 회랑 산책길.
+- [도깨비가 우는 밤 · 줄거리 지도 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/films/dokkaebi/): 응가리의 AI 애니메이션 「도깨비가 우는 밤」을 보름달 아래 떠 있는 섬 3D 지도로 따라가는 에피소드 가이드. 장소를 누르면 예고와 등장인물, 바로 보기 버튼이 열립니다.
+- [도깨비가 우는 밤 · 달밤 산책길 | GRACE UNIVERSE FILMS](https://graceuniverse.github.io/films/dokkaebi/walk.html): 「도깨비가 우는 밤」의 장면을 1인칭으로 걸어 보는 3D 달밤 마을 산책길.
 
 ## SERIES — 작은 가게를 위한 마케팅
-- [Marketing Series · 1부 미디어 지도 그리기 | GRACE UNIVERSE](https://graceuniverse.github.io/universe-home/series/): 작은 가게를 위한 마케팅 — 1부 미디어 지도 그리기. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
-- [Marketing Series · 2부 마이크로 타겟팅 | GRACE UNIVERSE](https://graceuniverse.github.io/universe-home/series/s2.html): 작은 가게를 위한 마케팅 — 2부 마이크로 타겟팅. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
-- [Marketing Series · 3부 마이크로 인플루언서 | GRACE UNIVERSE](https://graceuniverse.github.io/universe-home/series/s3.html): 작은 가게를 위한 마케팅 — 3부 마이크로 인플루언서. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
-- [Marketing Series · 4부 마이크로 커뮤니케이션 | GRACE UNIVERSE](https://graceuniverse.github.io/universe-home/series/s4.html): 작은 가게를 위한 마케팅 — 4부 마이크로 커뮤니케이션. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
-- [Marketing Series · 5부 마이크로 러닝 | GRACE UNIVERSE](https://graceuniverse.github.io/universe-home/series/s5.html): 작은 가게를 위한 마케팅 — 5부 마이크로 러닝. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
-- [Marketing Series · 6부 마이크로 월드 | GRACE UNIVERSE](https://graceuniverse.github.io/universe-home/series/s6.html): 작은 가게를 위한 마케팅 — 6부 마이크로 월드. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
+- [Marketing Series · 1부 미디어 지도 그리기 | GRACE UNIVERSE](https://graceuniverse.github.io/series/): 작은 가게를 위한 마케팅 — 1부 미디어 지도 그리기. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
+- [Marketing Series · 2부 마이크로 타겟팅 | GRACE UNIVERSE](https://graceuniverse.github.io/series/s2.html): 작은 가게를 위한 마케팅 — 2부 마이크로 타겟팅. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
+- [Marketing Series · 3부 마이크로 인플루언서 | GRACE UNIVERSE](https://graceuniverse.github.io/series/s3.html): 작은 가게를 위한 마케팅 — 3부 마이크로 인플루언서. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
+- [Marketing Series · 4부 마이크로 커뮤니케이션 | GRACE UNIVERSE](https://graceuniverse.github.io/series/s4.html): 작은 가게를 위한 마케팅 — 4부 마이크로 커뮤니케이션. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
+- [Marketing Series · 5부 마이크로 러닝 | GRACE UNIVERSE](https://graceuniverse.github.io/series/s5.html): 작은 가게를 위한 마케팅 — 5부 마이크로 러닝. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
+- [Marketing Series · 6부 마이크로 월드 | GRACE UNIVERSE](https://graceuniverse.github.io/series/s6.html): 작은 가게를 위한 마케팅 — 6부 마이크로 월드. 종이로 접은 3D 미니어처 마을을 돌려 보며 장면마다 마케팅 개념을 쉬운 글로 읽는 그레이스 유니버스의 시리즈입니다.
 
 ## 연락
 - 이메일: 준비 중
